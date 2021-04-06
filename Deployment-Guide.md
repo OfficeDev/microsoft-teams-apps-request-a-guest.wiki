@@ -235,7 +235,7 @@ Depending on your scenario you may wish to add the app to Microsoft Teams and pi
 
 - Open Teams admin center: https://admin.teams.microsoft.com/
 
-- Navigate to Teams apps > Manage Apps and click Upload.
+- Navigate to **Teams apps > Manage Apps** and click Upload.
 
 ![Upload](./Images/rag-upload-app.png)
 
@@ -243,7 +243,7 @@ Depending on your scenario you may wish to add the app to Microsoft Teams and pi
 
 ![Select File](./Images/rag-select-file.png)
 
-- Navigate to Teams apps > Setup policies and select the policy which applies to users who would need the app pinned.
+- Navigate to **Teams apps > Setup policies** and select the policy which applies to users who would need the app pinned.
 
 - Under Pinned apps select Add app.
 
@@ -253,46 +253,9 @@ Depending on your scenario you may wish to add the app to Microsoft Teams and pi
 
 ![Add pinned app](./Images/rag-add-pinned-app.png)
 
-### Known Issues
-The following issues have been identified during deployment of the app.
+**Note:** It might take a bit of time until the app setup polices applies to the user.
 
-1. API permissions are not granted when using the preview feature 'Admin consent requests'
-
-If the API permissions have not been set properly the Logic apps will not have the access they require to run the automated processes. If errors are seen during deployment with API permissions follow the steps below to manually assign the permissions:
-
-- Login to https://portal.azure.com as a subscription administrator
-- Navigate to Resource Groups and access the newly created resource group to view the API connections
-![API List](./Images/rag-api-list.png)
-- Click into each API connection in turn. Under Overview verify that 'Connected' is displayed under 'Status'.
-![API Connected](./Images/rag-api-connected.png)
-- If Connected is not displayed, navigate to 'Edit API connection' and click 'Authorize'
-![API Connected](./Images/rag-api-authorise.png)
-- Enter the credentials of the Guest Approver service account when prompted
-- Verify each of the API connections to ensure these are all Connected
-
-2. The first run of the Logic apps will not recognise that changes have been made to the SharePoint list.
-
-There is a known issue that a LogicApp will not recognise that a SharePoint list item has been modified. This only occurs on the first change to a SharePoint list item, all other changes are recognised. 
-
-Once you deploy the app and try adding a guest for the first time the DomainCheck LogicApp will not recognise that there is a change to the list item. The RequestaGuest LogicApp will also not recognise the first change to a SharePoint list item.
-
-**Workaround**
-
-To workaround this issue manually edit the SharePoint list item for the first request.
-
-- Create a new request in the Request-a-guest app
-- Access the SharePoint list at the new SharePoint site
-- Manually edit the list item, for example update the 'Justification' field
-- Wait for the DomainCheck Logic app to run and update the 'Domain Check' field to update to authorised
-- Manually edit the list item, for example update the 'Justification' field
-- Wait for the TeamApproval Logic app to run and post the adaptive cards to Teams
-- Approve the request through the Request-a-guest app or via the adaptive card
-- Manually edit the list item, for example update the 'Justification' field
-- Wait for the RequestaGuest LogicApp to run and invite the guest
-
-All subsequent requests will run without issues.
-
-
+After that you are ready to create your first request.
 
 
 ### **Appendix**
