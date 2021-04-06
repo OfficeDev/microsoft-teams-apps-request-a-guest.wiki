@@ -94,7 +94,7 @@ The file is located in the folder **Config**
 - AppRegistrationName - The name of the app registration. **This is created by the deployment script.**
 - ResourceGroup - The name for the resource group. **This is created by the deployment script.**
 - ServiceAccountUPN - The UPN of the service account created in step 1
-- KeyVaultName - The name of the KeyVault. This name **must** be globally unique. **This is created by the deployment script**.
+- KeyVaultName - The name of the KeyVault. This name **must** be globally unique and contain between 3 and 24 characters. **This is created by the deployment script**.
 - AutomationAccountName - The name to give to the automation account. **This is created by the deployment script.**
 - GuestApproverGroup - The Microsoft 365 Group that will be created. Members of this group will be able to approve guest requests. **This is created by the deployment script.**
 - RequestsSiteName - The name for the SharePoint site to host the list of requests. **This is created by the deployment script.**
