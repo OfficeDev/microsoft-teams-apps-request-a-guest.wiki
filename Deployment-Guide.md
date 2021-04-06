@@ -171,7 +171,7 @@ Once deployment has completed you will be presented with the following screen. T
 
 - Tick the "Guests" list and click Connect.
 
-![Add Guest List](./Images/rag-add-guestList.png)
+![Add Guest List](./Images/rag-add-guestlist.png)
 
 - On app 'OnStart' function, paste the group ID of the guest approvers group created by the deployment script. The group ID was provided at the end of the deployment.
 
