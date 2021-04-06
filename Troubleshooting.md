@@ -1,7 +1,7 @@
 
-The following issues have been identified during deployment of the app.
+The following potential issues have been identified during deployment of the app.
 
-1. API permissions are not granted when using the preview feature 'Admin consent requests'
+#### 1. API permissions are not granted when using the preview feature 'Admin consent requests'
 
 If the API permissions have not been set properly the Logic apps will not have the access they require to run the automated processes. If errors are seen during deployment with API permissions follow the steps below to manually assign the permissions:
 
@@ -15,7 +15,7 @@ If the API permissions have not been set properly the Logic apps will not have t
 - Enter the credentials of the Guest Approver service account when prompted
 - Verify each of the API connections to ensure these are all Connected
 
-2. The first run of the Logic apps will not recognise that changes have been made to the SharePoint list.
+#### 2. The first run of the Logic apps will not recognise that changes have been made to the SharePoint list.
 
 There is a known issue that a LogicApp will not recognise that a SharePoint list item has been modified. This only occurs on the first change to a SharePoint list item, all other changes are recognised. 
 
