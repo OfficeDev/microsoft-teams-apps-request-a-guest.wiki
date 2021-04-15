@@ -67,6 +67,8 @@ A service account is required to post Teams adaptive cards and receive notificat
 #### 2. Create or Define Approval Team
 
  A Microsoft Team and channel is used to post approval requests via an adaptive card, this can be a new or existing Team.
+
+ **Important** - Private channels are not currently supported by the Teams connector 
  
  The Team ID and Channel ID are required for the deployment. Steps to obtain these are located in appendix here: [Obtain Team and Channel ID](#Obtain-Teamd-and-Channel-ID) 
 

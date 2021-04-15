@@ -1,7 +1,15 @@
 
 The following potential issues have been identified during deployment of the app.
 
-#### 1. API permissions are not granted when using the preview feature 'Admin consent requests'
+## Table of Contents
+
+
+- [Table of Contents](#table-of-contents)
+    - [API permissions are not granted when using the preview feature 'Admin consent requests](#API-permissions-are-not-granted-when-using-the-preview-feature-'Admin-consent-requests)
+    - [The first run of the Logic apps will not recognise that changes have been made to the SharePoint list](#The-first-run-of-the-Logic-apps-will-not-recognise-that-changes-have-been-made-to-the-SharePoint-list)
+    - [Adaptive cards are not posted to the Teams Channel](#Adaptive-cards-are-not-posted-to-the-Teams-Channel)
+
+### API permissions are not granted when using the preview feature 'Admin consent requests'
 
 If the API permissions have not been set properly the Logic apps will not have the access they require to run the automated processes. If errors are seen during deployment with API permissions follow the steps below to manually assign the permissions:
 
@@ -15,7 +23,7 @@ If the API permissions have not been set properly the Logic apps will not have t
 - Enter the credentials of the Guest Approver service account when prompted
 - Verify each of the API connections to ensure these are all Connected
 
-#### 2. The first run of the Logic apps will not recognise that changes have been made to the SharePoint list.
+### The first run of the Logic apps will not recognise that changes have been made to the SharePoint list.
 
 There is a known issue that a LogicApp will not recognise that a SharePoint list item has been modified. This only occurs on the first change to a SharePoint list item, all other changes are recognised. 
 
@@ -37,6 +45,11 @@ To workaround this issue manually edit the SharePoint list item for the first re
 
 All subsequent requests will run without issues.
 
+### Adaptive cards are not posted to the Teams Channel
+
+The Logic app uses the Teams Connector to post adaptive cards to the Channel. This connector has some limitations as documented here: 
+
+[Microsoft teams connector known issues and limitations](https://docs.microsoft.com/en-us/connectors/teams/#known-issues-and-limitations "Teams connector")
 
 ### Didn't find your problem here?
 
