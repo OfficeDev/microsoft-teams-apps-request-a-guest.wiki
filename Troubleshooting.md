@@ -25,9 +25,9 @@ If the API permissions have not been set properly the Logic apps will not have t
 
 ### The first run of the Logic apps will not recognise that changes have been made to the SharePoint list.
 
-There is a known issue that a LogicApp will not recognise that a SharePoint list item has been modified. This only occurs on the first change to a SharePoint list item, all other changes are recognised. 
+There is a known issue that a Logic app will not recognise that a SharePoint list item has been modified. This only occurs on the first change to a SharePoint list item, all other changes are recognised. 
 
-Once you deploy the app and try adding a guest for the first time the DomainCheck LogicApp will not recognise that there is a change to the list item. The RequestaGuest LogicApp will also not recognise the first change to a SharePoint list item.
+Once you deploy the app and try adding a guest for the first time the DomainCheck Logic app will not recognise that there is a change to the list item. The RequestaGuest and Teamsapproval Logic apps will also not recognise the first change to a SharePoint list item.
 
 **Workaround**
 
@@ -49,7 +49,7 @@ All subsequent requests will run without issues.
 
 The Logic app uses the Teams Connector to post adaptive cards to the Channel. This connector has some limitations as documented here: 
 
-[Microsoft teams connector known issues and limitations](https://docs.microsoft.com/en-us/connectors/teams/#known-issues-and-limitations "Teams connector")
+[Microsoft Teams connector known issues and limitations](https://docs.microsoft.com/en-us/connectors/teams/#known-issues-and-limitations "Teams connector")
 
 ### Didn't find your problem here?
 

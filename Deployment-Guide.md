@@ -21,7 +21,7 @@ Request-a-guest is deployed using a PowerShell script to create all the resource
     - [Known Issues](#Known-Issues)
   - [Appendix](#Appendix)
     - [Azure Locations](#Azure-Locations)
-    - [Obtain Team and Channel ID](#Obtain-Teamd-and-Channel-ID) 
+    - [Obtain Team and Channel ID](#Obtain-Team-and-Channel-ID) 
   - [Further Reading](#Further-Reading)
  
 
