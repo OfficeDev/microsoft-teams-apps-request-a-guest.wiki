@@ -63,6 +63,7 @@ A service account is required to post Teams adaptive cards and receive notificat
 - SharePoint Online
 - Microsoft Teams
 
+**Important** - The service account is used to run the DomainCheck script using Azure runbooks. The account may need to be excluded from Conditional Access policies enforcing login restrictions.
 
 #### 2. Create or Define Approval Team
 
