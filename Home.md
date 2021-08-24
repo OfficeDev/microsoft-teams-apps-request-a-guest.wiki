@@ -1,6 +1,6 @@
 Many organisations have a requirement to control guest access into their Azure AD tenant. This can be achieved by locking down guest access within Azure AD so only administrators and those in the guest inviter role can issue invites to external guests. This can also be extended to SharePoint and OneDrive by only allowing sharing with existing guests in the tenant. For more information on controlling external access see:  [Limit Sharing in Microsoft 365](https://docs.microsoft.com/en-us/microsoft-365/solutions/microsoft-365-limit-sharing?view=o365-worldwide "Limit Sharing in Microsoft 365") 
 
-Once organisations control access this way there is a need to establish an operational procedure for employees to request that a guest is added to the tenant. The **Request-a-guest** app supports this requirement by providing a method for employees to request that a guest is added to the tenant and allows only authorised users to approve these requests.
+Once organisations control access this way there is a need to establish an operational procedure for employees to request that a guest is added to the tenant. The **Request-a-guest** app supports this requirement by providing a method for employees to request that a guest is added to the tenant and allows only the authorised users to approve these requests.
 
 - Provides a simple form for employees to request a guest is added to the tenant.
 - In built approval process to only progress requests if the guest domain is on the allow list (if required).
