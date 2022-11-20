@@ -5,24 +5,25 @@ Request-a-guest is deployed using a PowerShell script to create all the resource
 ## Table of Contents
 
 
-- [Table of Contents](#table-of-contents)
+- [Request-a-guest Deployment](#request-a-guest-deployment)
+  - [Table of Contents](#table-of-contents)
     - [Prerequisites](#prerequisites)
     - [Permissions](#permissions)
     - [Installation](#installation)
-      - [1. Create Service Account](#1-crete-service-account)
+      - [1. Create Service Account](#1-create-service-account)
       - [2. Create or Define Approval Team](#2-create-or-define-approval-team)
       - [3. Define Deployment Variables](#3-define-deployment-variables)
       - [4. Run Deployment](#4-run-deployment)
-      - [5. Import the PowerApp](#5-Import-the-PowerApp)
-      - [6. Modify the PowerApp](#6-Modify-the-PowerApp)
-      - [7. Share the PowerApp with users](#7-Share-the-PowerApp)
-      - [8. Add Guest Approvers](#8-Add-Guest-Approvers)
-      - [9. Add the App to Teams](#9-Add-the-App-to-Teams)
-    - [Known Issues](#Known-Issues)
-  - [Appendix](#Appendix)
-    - [Azure Locations](#Azure-Locations)
-    - [Obtain Team and Channel ID](#Obtain-Team-and-Channel-ID) 
-  - [Further Reading](#Further-Reading)
+      - [5. Import the PowerApp](#5-import-the-powerapp)
+      - [6. Modify the PowerApp](#6-modify-the-powerapp)
+      - [7. Share the PowerApp](#7-share-the-powerapp)
+      - [8. Add Guest Approvers](#8-add-guest-approvers)
+      - [9. Add Guest Approvers](#9-add-guest-approvers)
+      - [10. Add the App to Teams](#10-add-the-app-to-teams)
+    - [**Appendix**](#appendix)
+      - [Azure Locations](#azure-locations)
+      - [Obtain Team and Channel ID](#obtain-team-and-channel-id)
+    - [Further Reading](#further-reading)
  
 
 
@@ -100,6 +101,7 @@ The file is located in the folder **Config**
 - KeyVaultName - The name of the KeyVault. This name **must** be globally unique and contain between 3 and 24 characters. **This is created by the deployment script**.
 - AutomationAccountName - The name to give to the automation account. **This is created by the deployment script.**
 - GuestApproverGroup - The Microsoft 365 Group that will be created. Members of this group will be able to approve guest requests. **This is created by the deployment script.**
+- GuestRequestorGroup - The Microsoft 365 Group that will be created. Members of this group will be able to create guest requests. **This is created by the deployment script.**
 - RequestsSiteName - The name for the SharePoint site to host the list of requests. **This is created by the deployment script.**
 - RequestSiteDesc - A description for the SharePoint site.
 - ManagedPath - The SharePoint managed path. This is usually 'Sites' but may be customised if you wish to use a different site collection.
@@ -208,7 +210,19 @@ Now that the app has been deployed you must add guest approvers to the Guest App
 
 - Add users to this group so that they will see the additional "Approve requests" tab and can approve guest requests.
 
-#### 9. Add the App to Teams
+#### 9. Add Guest Approvers
+
+After adding the Approvers to the Guest Approvers Group you need to do the same for the Guest Requestor Group. This also can be done manually through Azure Active Directory.
+
+- Navigate to https://portal.azure.com and access Azure AD, Groups.
+
+- Search for the Guest Requestors group that was created as part of the deployment script. The name was provided when you modified the Config file.
+
+> **Note**  
+> The deployment will create the group with manual member assignment but you can also use Dynamic Group Membership to add members to the group based on specific expressions.  
+> **More details can be found here:** [Dynamic membership rules for groups in Azure Active Directory](https://learn.microsoft.com/en-us/azure/active-directory/enterprise-users/groups-dynamic-membership)
+
+#### 10. Add the App to Teams
 
 Depending on your scenario you may wish to add the app to Microsoft Teams and pin for all users. This can be achieved by following the steps below.
 
