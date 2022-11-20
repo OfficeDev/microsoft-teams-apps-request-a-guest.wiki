@@ -218,7 +218,7 @@ After adding the Approvers to the Guest Approvers Group you need to do the same 
 
 - Search for the Guest Requestors group that was created as part of the deployment script. The name was provided when you modified the Config file.
 
-> **Note**  
+> :memo: **Note**  
 > The deployment will create the group with manual member assignment but you can also use Dynamic Group Membership to add members to the group based on specific expressions.  
 > **More details can be found here:** [Dynamic membership rules for groups in Azure Active Directory](https://learn.microsoft.com/en-us/azure/active-directory/enterprise-users/groups-dynamic-membership)
 
